@@ -8,6 +8,7 @@ todoapp:
   namespace: todoapp
   image:
     repository: eugene9451/todoapp
+    tag: "latest"
 
   resources:
     requests:
